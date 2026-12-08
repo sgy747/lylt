@@ -239,21 +239,21 @@ CCTV-16奥林匹克,http://dx.joygala.cn:8118/rtp/239.49.8.31:8000
 CCTV-16奥林匹克,http://www.tangtuanpp.fun:4000/rtp/233.50.201.192:5140
 CCTV-16奥林匹克,http://106.59.3.189:55555/rtp/239.200.200.193:8776
 CCTV-16奥林匹克,http://112.66.101.66:8888/rtp/239.253.64.251:5140
-CCTV-17农村农业,http://113.98.11.46:3000/673168256
-CCTV-17农村农业,http://58.210.97.102:1234/673168256
-CCTV-17农村农业,http://www.ikerobot.com:1234/673168256
-CCTV-17农村农业,http://47.103.64.145:8014/673168256
-CCTV-17农村农业,http://my1nas.dpdns.org:1234/673168256
-CCTV-17农村农业,http://112.85.93.3:7788/673168256
-CCTV-17农村农业,http://222.213.105.65:7788/673168256
-CCTV-17农村农业,http://2280.eu.org:1234/673168256
-CCTV-17农村农业,http://47.100.80.251:50001/673168256
-CCTV-17农村农业,http://117.146.74.202:1234/673168256
-CCTV-17农村农业,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
-CCTV-17农村农业,http://183.129.255.66:8480/hls/18/index.m3u8
-CCTV-17农村农业,http://113.26.251.182:8009/hls/17/index.m3u8
-CCTV-17农村农业,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?b=200-4000
-CCTV-17农村农业,http://175.24.134.198:1234/673168256
+CCTV-17农业农村,http://113.98.11.46:3000/673168256
+CCTV-17农业农村,http://58.210.97.102:1234/673168256
+CCTV-17农业农村,http://www.ikerobot.com:1234/673168256
+CCTV-17农业农村,http://47.103.64.145:8014/673168256
+CCTV-17农业农村,http://my1nas.dpdns.org:1234/673168256
+CCTV-17农业农村,http://112.85.93.3:7788/673168256
+CCTV-17农业农村,http://222.213.105.65:7788/673168256
+CCTV-17农业农村,http://2280.eu.org:1234/673168256
+CCTV-17农业农村,http://47.100.80.251:50001/673168256
+CCTV-17农业农村,http://117.146.74.202:1234/673168256
+CCTV-17农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+CCTV-17农业农村,http://183.129.255.66:8480/hls/18/index.m3u8
+CCTV-17农业农村,http://113.26.251.182:8009/hls/17/index.m3u8
+CCTV-17农业农村,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?b=200-4000
+CCTV-17农业农村,http://175.24.134.198:1234/673168256
 CCTV5+体育赛事,http://113.98.11.46:3000/641886773
 CCTV5+体育赛事,http://58.210.97.102:1234/641886773
 CCTV5+体育赛事,http://47.103.64.145:8014/641886773
@@ -282,10 +282,10 @@ CCTV5+体育赛事,https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5plus
 山东综艺,http://39.77.159.206:4002/rtp/239.253.254.159:8000
 山东生活,http://144.255.31.42:6688/udp/239.21.1.175:5002
 山东生活,http://39.77.159.206:4002/rtp/239.253.254.151:8000
-山东新闻频道,http://144.255.31.42:6688/udp/239.21.1.140:5002
-山东新闻频道,http://39.77.159.206:4002/rtp/239.253.254.23:8000
-山东文旅频道,http://144.255.31.42:6688/udp/239.21.1.176:5002
-山东文旅频道,http://39.77.159.206:4002/rtp/239.253.254.160:8000
+山东新闻,http://144.255.31.42:6688/udp/239.21.1.140:5002
+山东新闻,http://39.77.159.206:4002/rtp/239.253.254.23:8000
+山东文旅,http://144.255.31.42:6688/udp/239.21.1.176:5002
+山东文旅,http://39.77.159.206:4002/rtp/239.253.254.160:8000
 山东教育卫视,http://113.98.11.46:3000/609154353
 山东教育卫视,http://www.ikerobot.com:1234/609154353
 山东教育卫视,http://58.210.97.102:1234/609154353
@@ -301,7 +301,6 @@ CCTV5+体育赛事,https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5plus
 山东教育卫视,http://110.72.84.47:808/hls/36/index.m3u8
 山东教育卫视,http://113.26.251.182:8009/hls/65/index.m3u8
 山东教育卫视,http://175.24.134.198:1234/609154353
-临沂综合,https://m3u8-channel.lytv.tv/nmip-media/channellive/channel111841/playlist.m3u8
 卫视频道,#genre#,
 湖南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
 湖南卫视,http://110.72.84.47:808/hls/1003/index.m3u8
@@ -870,8 +869,6 @@ CCTV5+体育赛事,https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5plus
 天龙八部,https://isus.cc/php/huya.php?id=20985816
 爱情公寓,http://live.metshop.top/huya/11336726
 家有儿女,http://222.186.39.21:35466/huya/11352872
-亮剑,http://cfss.cc/cdn/huya/30080238.flv
-亮剑,http://live.metshop.top/huya/30080238
 雪豹,http://cfss.cc/cdn/huya/29580970.flv
 雪豹,http://live.metshop.top/huya/29580970
 士兵突击,http://live.metshop.top/huya/11342430
@@ -880,9 +877,6 @@ CCTV5+体育赛事,https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5plus
 笑傲江湖,https://www.goodiptv.club/huya/26355790
 神雕侠侣,https://www.goodiptv.club/huya/11352964
 神雕侠侣,http://live.metshop.top/huya/11352964
-狂飙,http://8.155.43.98:35455/yy/1354936131
-狂飙,http://222.186.39.21:35466/yy/1354936131
-狂飙,http://shorturl.jxpan.vip:880/r/baoshi_aio/yy/1354936131
 陈情令,http://live.metshop.top/huya/29465862
 陈情令,https://www.goodiptv.club/huya/29465862
 
@@ -945,7 +939,5 @@ CHC影迷电影,http://xch819.cn:7788/952383261
 鬼吹灯之怒晴湘西,http://live.metshop.top/huya/11602075
 鬼吹灯之龙岭迷窟,http://live.metshop.top/huya/29465863
 鬼吹灯之云南虫谷,http://live.metshop.top/huya/11352898
-林正英,http://8.155.43.98:35455/yy/1351505899
-周星驰,http://222.186.39.21:35466/huya/11342412
 
 
